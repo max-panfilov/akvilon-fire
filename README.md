@@ -1,4 +1,4 @@
-# Akvilon Fire
+# Push Fire
 
 Firebase Push Notification Service — бекенд для отправки push-уведомлений через Firebase Cloud Messaging.
 
